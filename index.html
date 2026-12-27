@@ -2,21 +2,93 @@
 <html lang="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#040918">
-<title>Sonar — Silent speech</title>
-<meta name="description" content="Sonar is building glasses that use ultrasound to recognize the words you silently mouth. Coming soon.">
+<meta name="theme-color" content="#ffffff">
+<title>Sonar — Silent speech glasses</title>
+<meta name="description" content="Sonar is building glasses that turn silently mouthed words into text. Coming soon.">
 <link rel="icon" href="sonar.svg">
 <link rel="stylesheet" href="style.css">
-<body>
-<header><div class="brand"><img src="sonar.svg" alt="">Sonar</div>
-<a href="https://www.linkedin.com/in/abinash-pegu-b9637b179/" target="_blank" rel="noopener">Get in touch</a></header>
+<body id="top">
+<header><a class="brand" href="#top"><img src="sonar.svg" alt="">Sonar</a>
+<nav><a href="#technology">Technology</a><a href="#notes">In use</a><a href="https://www.linkedin.com/in/abinash-pegu-b9637b179/" target="_blank" rel="noopener">Get in touch</a></nav></header>
 <main>
-<div class="copy">
-<h1>Speak in <em>silence.</em></h1>
-<p>We’re building glasses that use ultrasound to recognize the words you silently mouth.</p>
+<div class="visual"><div class="glasses"><div class="product"><img src="glasses.svg" alt="Glasses with ultrasound on both lower rims and bone conduction sensors at both nose pads and a six-axis IMU in the temple arm.">
+<svg class="markers" viewBox="0 0 700 360" aria-hidden="true">
+<g><circle cx="103" cy="296" r="6"/><circle cx="597" cy="296" r="6"/>
+<path d="M91 314q9 14 27 14M82 321q15 20 39 19M609 314q-9 14-27 14M618 321q-15 20-39 19"/></g>
+<g><circle cx="304" cy="230" r="6"/><circle cx="396" cy="230" r="6"/>
+<path d="M290 227l-5 12m-2-15-5 12m132-9 5 12m2-15 5 12"/></g>
+<g><circle cx="610" cy="72" r="6"/><path d="M596 65a16 16 0 0 1 24-6m4 20a16 16 0 0 1-24 6"/></g>
+</svg></div>
+<div class="key" role="group" aria-label="Highlight a sensor on the frame">
+<button aria-pressed="true">Ultrasound</button><button aria-pressed="false">Bone conduction</button><button aria-pressed="false">Six-axis IMU</button>
 </div>
-<canvas aria-hidden="true"></canvas>
+<div class="location" aria-live="polite">Lower rims · Lip and jaw movement</div>
+</div><div class="diagram" aria-hidden="true">
+<canvas></canvas>
+<div class="traces"><span>Ultrasound</span><span>Bone conduction</span><span>Six-axis IMU</span></div>
+<div class="phones"><span>ɑ</span><span>n</span><span>m</span><span>aɪ</span><span>w</span><span>eɪ</span></div>
+<div class="words"><span>On</span><span>my</span><span>way.</span></div>
+</div></div>
+<div class="tour"><section class="hero">
+<div class="copy">
+<div class="label"><i></i> Coming soon</div>
+<h1>Speak in<br>silence.</h1>
+<p>Glasses that turn your words into text, whether you speak, whisper, or mouth them silently.</p>
+</div>
+<a class="explore" href="#technology"><svg width="20" height="23" viewBox="0 0 20 23" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M10 1v20m-8-8 8 8 8-8"/></svg>Explore the signals</a>
+</section></div>
+<div id="technology">
+<section>
+<div class="copy"><div class="label">01 &nbsp; / &nbsp; Ultrasound</div>
+<h2>A word leaves<br>an echo.</h2>
+<p>Even in silence, your lips and jaw move. Tiny speakers in the frame send out ultrasound. Microphones pick up how the echoes change.</p></div>
+</section>
+<section>
+<div class="copy"><div class="label">02 &nbsp; / &nbsp; Bone conduction</div>
+<h2>Vibrations at<br>the nose pads.</h2>
+<p>Sensors in both nose pads pick up tiny vibrations that travel through bone and skin.</p></div>
+</section>
+<section>
+<div class="copy"><div class="label">03 &nbsp; / &nbsp; Six-axis IMU</div>
+<h2>Separating<br>head motion.</h2>
+<p>A motion sensor in the temple arm tracks head turns and nods so Sonar can distinguish them from speech movements.</p></div>
+</section>
+<div class="decode">
+<section class="story">
+<div class="copy"><div class="label">04 &nbsp; / &nbsp; Signal fusion</div>
+<h2>Three signals,<br>in sync.</h2>
+<p>Sonar lines up echoes, vibrations, and head motion on the same timeline. The model reads all three together.</p></div>
+<div class="copy"><div class="label">05 &nbsp; / &nbsp; Phoneme recognition</div>
+<h2>The sounds<br>of silence.</h2>
+<p>The model identifies small units of speech called phonemes. In “my,” that’s /m/ followed by /aɪ/.</p></div>
+<div class="copy"><div class="label">06 &nbsp; / &nbsp; The goal</div>
+<h2>One quiet<br>reply.</h2>
+<p>On a crowded train, you mouth “On my way.” The words appear on your screen.</p>
+<a class="back" href="#notes">What you can do with Sonar</a></div>
+</section>
+</div>
+</div>
 </main>
-<footer><span></span>Coming soon</footer>
+<aside id="notes" aria-labelledby="note-title"><div class="day">
+<div class="intro">
+<h2 id="note-title">Your words.<br>Your choice.</h2>
+<p><strong>Say it out loud, whisper&nbsp;it, or mouth it silently.</strong> Take notes, send messages, set reminders, or talk to AI in any of the three modes.</p>
+</div>
+<div class="moments">
+<div class="places" role="group" aria-label="Explore a day with Sonar">
+<button aria-pressed="true"><time>08:10</time>Making coffee</button>
+<button aria-pressed="false"><time>10:45</time>At your desk</button>
+<button aria-pressed="false"><time>14:30</time>At the library</button>
+<button aria-pressed="false"><time>18:05</time>On the train</button>
+</div>
+<div class="scene" aria-live="polite">
+<div class="mode"><svg aria-hidden="true" viewBox="0 0 48 24"></svg><span>Voice</span></div>
+<h3>Both hands full.</h3>
+<p>While you pour your coffee, say the idea you want to remember.</p>
+<div class="sample"><span>Personal note</span><blockquote>“Open the talk with the story about the missed train.”</blockquote></div>
+</div>
+</div>
+<a class="back" href="#top">Back to top</a>
+</div></aside>
 <script src="signal.js"></script>
 </body></html>
